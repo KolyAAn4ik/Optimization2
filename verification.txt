@@ -1,0 +1,18 @@
+=== Независимая проверка (NumPy) ===
+OK  f >= 0          val=-0.0000
+OK  f <= cap        val=0.0000
+OK  balance_v0      val=-182.0000
+OK  balance_v1      val=0.0000
+OK  balance_v2      val=0.0000
+OK  balance_v3      val=0.0000
+OK  balance_v4      val=0.0000
+OK  balance_v5      val=0.0000
+OK  balance_v6      val=0.0000
+OK  balance_v7      val=0.0000
+OK  balance_v8      val=0.0000
+OK  balance_v9      val=0.0000
+OK  balance_v10     val=0.0000
+OK  balance_v11     val=182.0000
+
+ALL PASS: True
+F (пересчёт) = 182.000000 Мбит/с
